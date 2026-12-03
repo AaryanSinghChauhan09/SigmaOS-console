@@ -97,7 +97,7 @@ install_omaterm_command() {
 
   # The host CLI is omaterm plus the libraries it sources; ship them side by
   # side so the dirname-based `source` in omaterm resolves them.
-  base_url="https://raw.githubusercontent.com/omacom-io/omaterm/refs/heads/${OMATERM_REF:-master}/bin/host"
+  base_url="https://raw.githubusercontent.com/AaryanSinghChauhan09-io/omaterm/refs/heads/${OMATERM_REF:-master}/bin/host"
 
   for file in omaterm omaterm-limits omaterm-templates omaterm-op; do
     tmp_file="$(mktemp)"
