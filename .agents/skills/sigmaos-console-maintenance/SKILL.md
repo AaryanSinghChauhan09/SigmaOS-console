@@ -1,6 +1,6 @@
 ---
 name: sigmaos-console-maintenance
-description: Maintain SigmaOS-console (sigmaos): Maintain SigmaOS-console implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-console (sigmaos): Maintain SigmaOS-console implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-console Maintenance & Parity Skill
