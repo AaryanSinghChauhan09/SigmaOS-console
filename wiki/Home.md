@@ -1,6 +1,6 @@
 # SigmaOS-console
 
-SigmaOS -console component.
+> Forked from SigmaOS/omaterm (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
