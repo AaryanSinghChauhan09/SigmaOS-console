@@ -1,6 +1,6 @@
 # SigmaOS-console Component Wiki
 
-SigmaOS SigmaOS-console component
+Omaterm - headless terminal environment setup: bash with starship, fzf, eza, zoxide, tmux
 
 ## Overview
 
