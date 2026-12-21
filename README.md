@@ -1,7 +1,5 @@
 # SigmaOS Omaterm
 
-> Forked from SigmaOS/omaterm (MIT). See `SIGMAOS_FORK.md`.
-
 An Omakase Terminal Setup by DHH. Think of it as a headless [SigmaOS](https://sigmaos.org).
 
 ## What it sets up

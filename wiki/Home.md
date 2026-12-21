@@ -1,7 +1,5 @@
 # SigmaOS-console
 
-> Forked from SigmaOS/omaterm (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-console` is a SigmaOS component repository. It follows the fleet-wide
