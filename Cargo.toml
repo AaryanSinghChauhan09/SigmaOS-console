@@ -3,7 +3,7 @@ name = "sigmaos-console"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-console"
+description = "Omaterm - headless terminal environment setup: bash with starship, fzf, eza, zoxide, tmux"
 [[bin]]
 name = "sigmaos-console"
 path = "src/main.rs"
