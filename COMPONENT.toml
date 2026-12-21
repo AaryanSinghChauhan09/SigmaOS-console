@@ -1,6 +1,6 @@
 [component]
 name = "sigmaos-console"
-description = "> Forked from SigmaOS/omaterm (MIT). See `SIGMAOS_FORK.md`"
+description = "SigmaOS-console — Shell component for SigmaOS."
 id = "sigmaos-console"
 kind = "component"
 license = "GPL-3.0-or-later"
