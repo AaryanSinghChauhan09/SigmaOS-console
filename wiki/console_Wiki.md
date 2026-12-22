@@ -6,7 +6,7 @@ Omaterm - headless terminal environment setup: bash with starship, fzf, eza, zox
 
 SigmaOS-console is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-console`
 
 **Depends on:** (none)
 
