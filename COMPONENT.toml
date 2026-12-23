@@ -1,5 +1,5 @@
 [component]
-name = "sigmaos-console"
+name = "SigmaOS-console"
 description = "Omaterm - headless terminal environment setup: bash with starship, fzf, eza, zoxide, tmux"
 id = "sigmaos-console"
 kind = "component"
